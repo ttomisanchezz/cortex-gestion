@@ -55,3 +55,16 @@ Aprendizajes:
 - `list_projects` del conector lista por nombre y ref: buscar por ref y por nombre antes de dar un proyecto por perdido.
 Próximo paso: Tomás decide Sheets o Excel — Modelo: Sonnet 5.5 + advisor
 Cambia una regla de plata o del método: no
+
+CIERRE — somos-piedra — 20/11 14:10 — Cuenta dueña del Supabase del panel: sin acceso
+
+Hecho:
+- Capturas de Tomás: ni tominicoaxel (sciollatomas@gmail.com: DASHBOAR AQUASOL, trainer tracker) ni frannnn87 (fm98717@gmail.com: appsomospiedra, app ventas, portal-techsur, tareas-app) tienen el panel. Está en «frantomiphones-arch's Org» (GitHub «frantomiphones-arch», que en el selector de GitHub aparece como «Cerré sesión»). Tomás no tiene clave ni forma de iniciar sesión.
+- Gmail de la conexión: sin mails de Supabase. `get_organization` del conector no lista miembros.
+Decisiones: ninguna. Recomendación: que Fran recupere la cuenta (mail probable frantomiphones@gmail.com) e invite a sciollatomas@gmail.com como Owner; plan B, mudar el panel a un Supabase de Tomás.
+Pendientes nuevos:
+- [ ] Recuperar el acceso a la cuenta dueña del Supabase (ver pendientes.md) — Tomás / Fran
+Pendientes cerrados: ninguno
+Aprendizajes: el conector de Supabase sigue funcionando con la sesión de esa cuenta aunque el navegador ya no la tenga: sirve para leer y migrar, no para ajustes del Dashboard.
+Próximo paso: Tomás le pasa el pedido a Fran — Modelo: —
+Cambia una regla de plata o del método: no

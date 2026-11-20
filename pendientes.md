@@ -44,6 +44,7 @@ Lista viva, ordenada por la prioridad de `proyectos.json`.
 - [ ] Cotización 0003 (piedra ocre $250.000): ¿El Sauce o sin cliente? — Tomás — desde 18/11
 
 ### Panel: Supabase y Excel ↔ panel (desde 20/11)
+- [ ] Recuperar el acceso a la cuenta dueña del Supabase del panel (GitHub «frantomiphones-arch»; mail probable frantomiphones@gmail.com, el de la invitación de la página de Facebook): Tomás no tiene sesión ni clave. Pedirle a Fran que entre (o recupere la clave por mail) y que invite a sciollatomas@gmail.com como Owner de «frantomiphones-arch's Org» (Dashboard → Team → Invite). Sin eso no se puede apagar el registro abierto ni pasar a Pro desde el Dashboard. No bloquea la 17b: el conector de Supabase del chat sí ve el proyecto. Si no se recupera: mudar el panel a un Supabase de la cuenta de Tomás (tominicoaxel tiene 1 lugar libre en el plan free) — Tomás (Fran) — desde 20/11
 - [ ] **Decidir Google Sheets o Excel para la sincronización con el panel.** Propuesta sin decidir: Sheets, para que sincronice al instante en las dos direcciones y no dependa de una PC prendida; costo: el papá de Fran abre la planilla en Sheets. Si Sheets, se reescribe la corrida 17b; si Excel, Tomás copia el archivo y se relanza — Tomás — desde 20/11
 - [ ] Pasar el Excel a `E:\somos-piedra-panel\datos\dia-a-dia\` (si es Excel) y relanzar la 17b limpia con `prompts\2026-11-17b\LANZAR.md` — Tomás → Claude — desde 20/11
 - [ ] Prompt para arreglar `api/` de Vercel (no urge; ver línea del 02/11 abajo) — Claude — desde 20/11
