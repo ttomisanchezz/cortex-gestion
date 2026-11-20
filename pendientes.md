@@ -44,7 +44,6 @@ Lista viva, ordenada por la prioridad de `proyectos.json`.
 - [ ] Cotización 0003 (piedra ocre $250.000): ¿El Sauce o sin cliente? — Tomás — desde 18/11
 
 ### Panel: Supabase y Excel ↔ panel (desde 20/11)
-- [ ] Encontrar la cuenta de Supabase del panel `msanpdcnkroqczwosocr`: no está en la del conector, la de Franco, tomassanchez2018 ni tominicoaxel; Vercel → Storage vacío; `appsomospiedra` no es el panel. Falta probar sciollatomas@gmail.com (cuenta de Vercel del panel) y GitHub ttomisanchezz. El proyecto existe (Erasmo se logueó al panel el 16/11): está en alguna cuenta. Si no aparece: Supabase nuevo y mudar el panel, con OK de Tomás — Claude (Tomás: login/2FA si hace falta) — desde 20/11
 - [ ] **Decidir Google Sheets o Excel para la sincronización con el panel.** Propuesta sin decidir: Sheets, para que sincronice al instante en las dos direcciones y no dependa de una PC prendida; costo: el papá de Fran abre la planilla en Sheets. Si Sheets, se reescribe la corrida 17b; si Excel, Tomás copia el archivo y se relanza — Tomás — desde 20/11
 - [ ] Pasar el Excel a `E:\somos-piedra-panel\datos\dia-a-dia\` (si es Excel) y relanzar la 17b limpia con `prompts\2026-11-17b\LANZAR.md` — Tomás → Claude — desde 20/11
 - [ ] Prompt para arreglar `api/` de Vercel (no urge; ver línea del 02/11 abajo) — Claude — desde 20/11
@@ -68,7 +67,7 @@ Lista viva, ordenada por la prioridad de `proyectos.json`.
 - [ ] Revisar la corrida 2026-11-17a de Erasmo (`cea7308`, REVISAR.md) y el `package-lock.json` que modificó `npm install` de `conectar-piedra.ps1` (sacó 26 paquetes): no commitearlo hasta revisarlo — Claude — desde 17/11
 - [ ] **Corrida 2026-11-17b (Excel → panel):** Tomás pone el Excel más nuevo (Drive del papá de Fran) en `E:\somos-piedra-panel\datos\dia-a-dia\`, cierra las sesiones de la 17b que quedaron esperando y relanza las 7 (`prompts\2026-11-17b\LANZAR.md`); Claude revisa la integración; Tomás corre `SUBIR-EXCEL.cmd` — Tomás → Claude — desde 17/11 | 20/11: cortó 2 veces (`datos\dia-a-dia\` vacía); intentos apartados en `.sesiones\_2026-11-17b-intento1` e `_intento2`; se relanza limpio con `LANZAR.md` cuando esté el Excel. Si Tomás elige Google Sheets en vez de Excel, se reescribe la 17b (ver abajo)
 - [ ] Excel: columna con el WhatsApp del cliente en las hojas de VENTAS, desde hoy (para el cruce anuncio → venta) — Tomás/Fran — desde 17/11
-- [ ] Panel: apagar «Allow new users to sign up» en Supabase **`msanpdcnkroqczwosocr`** (no en appsomospiedra) — Tomás — desde 17/11 (20/11: bloqueado hasta encontrar en qué cuenta está ese proyecto)
+- [ ] Panel: apagar «Allow new users to sign up» en Supabase **`msanpdcnkroqczwosocr`** (no en appsomospiedra) — Tomás — desde 17/11 (20/11: el proyecto está en «frantomiphones-arch's Org»; ver Dashboard con esa cuenta)
 - [ ] Panel: commitear el `.gitignore` con `datos/` y `.vercel`; crear el repo en GitHub para poder hacer push — Claude/Tomás — desde 17/11
 - [ ] Supabase Pro para el panel (el free se pausa a los 7 días sin uso) — Tomás decide — desde 17/11
 - [ ] 76 sin rótulo para el orgánico: está en `editor-reels-tomas\.sesiones\2026-11-16d\piedra-ia-9a\trabajo\P76IA\reel-codigo.mp4` (no se entregó al lote) — Tomás — desde 17/11

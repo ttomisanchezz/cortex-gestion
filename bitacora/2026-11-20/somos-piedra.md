@@ -39,3 +39,19 @@ Hecho:
 Aprendizajes:
 - En Upload-Post la cuenta de FB figura como «Elija Piedra Sas», pero `get_facebook_pages` da la página correcta: se publica con `facebookPageId: 1025898313949204` y `facebookMediaType: REELS`.
 - Para no volver a subir el video: `get_scheduled_post` del post de IG da la URL firmada del mp4 (dura 6 h) y `upload_video` la acepta como `videoPathOrUrl`. Subir archivos propios por `create_media_upload` no anda: el PUT a r2.cloudflarestorage.com lo bloquea el proxy en la nube y en la PC.
+
+CIERRE — somos-piedra — 20/11 13:50 — Supabase del panel encontrado
+
+Hecho:
+- El proyecto `msanpdcnkroqczwosocr` SÍ aparece en el conector de Supabase (`list_projects`): se llama `somos-piedra-panel`, us-east-2, creado el 19/10/2026 18:54 UTC, ACTIVE_HEALTHY, en la organización «frantomiphones-arch's Org» (id lpkravrwhlqbubfyemjl). El API del proyecto responde (pide apikey), así que existe y no está pausado. La revisión anterior no lo vio (buscaba por otro nombre o en otra conexión).
+- En la misma organización hay otro proyecto, «frantomiphones-arch's Project» (`wepuwdjwfmntwkrauhub`, creado el 19/10 20:52 UTC), INACTIVE (pausado). No se tocó.
+- Supabase en el Chrome «Browser 1» no tiene sesión (pide login; último usado: GitHub). No se inició sesión ni se creó nada.
+Decisiones (qué y por qué):
+- Ninguna. «Supabase nuevo y mudar el panel» deja de hacer falta.
+Pendientes nuevos: ninguno.
+Pendientes cerrados:
+- Encontrar la cuenta de Supabase del panel (pasa a `pendientes-archivo.md`).
+Aprendizajes:
+- `list_projects` del conector lista por nombre y ref: buscar por ref y por nombre antes de dar un proyecto por perdido.
+Próximo paso: Tomás decide Sheets o Excel — Modelo: Sonnet 5.5 + advisor
+Cambia una regla de plata o del método: no

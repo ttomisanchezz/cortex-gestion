@@ -112,3 +112,6 @@ Lo que se cerró de `pendientes.md`, en la misma sección, con la fecha. No se b
 ## 2. Somos Piedra (`somos-piedra`) — cerrados 18/11 (madrugada)
 - [x] 18/11 Prueba en vivo de 10 min de lo del 17/11 (envío con precio, despedida, factura con forma de pago) — Claude, desde 17/11
 - [x] 18/11 "Prendé para todos": `CEREBRO_MODO=nuevos` + `NUMEROS_PILOTO=todos` y limpiar las claves repetidas del `.env` (NUMEROS_TESTER, MODO_ESCUCHA, MODO_BORRADOR); Tomás reinicia — Claude con la frase de Tomás, desde 17/11
+
+## 2. Somos Piedra (`somos-piedra`) — cerrados el 20/11 (Supabase del panel)
+- [x] 20/11 Encontrar la cuenta de Supabase del panel `msanpdcnkroqczwosocr`: está en la organización «frantomiphones-arch's Org» (id lpkravrwhlqbubfyemjl), proyecto `somos-piedra-panel`, us-east-2, creado el 19/10/2026, ACTIVE_HEALTHY. Lo ve el conector de Supabase — Claude — desde 20/11
