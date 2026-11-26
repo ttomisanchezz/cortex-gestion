@@ -58,6 +58,7 @@ Errores que no queremos repetir y trucos que funcionaron. Cada uno con su fecha.
 - 02/11/2026 — Business Suite desde Claude in Chrome: el input de archivo se crea al hacer clic. Parcheá `HTMLInputElement.prototype.click` para atraparlo, usá `file_upload` y después restaurá el original.
 
 ## Pauta para clientes
+- 25/11/2026 — **Ads Manager por la interfaz (tabla virtual):** get_page_text solo trae las filas visibles. Día por día: una URL por fecha (`date=AAAA-MM-DD_AAAA-MM-DD`) + filtro «Con entrega» (`filter_set=campaign.impressions-NUMBER%1EGREATER_THAN%1E0`) y sumar chats × costo de cada campaña. Anuncios: `&sort=results~0` pone arriba los que más chats hicieron. Para ver cansancio, comparar el costo por chat del mismo anuncio en 3 ventanas (mejores días, la semana, últimos 2 días).
 - 04/11/2026 — Cambiar el presupuesto de una campaña CBO por el MCP de Meta la deja PAUSADA: reactivar enseguida con ads_activate_entity.
 - 04/11/2026 — Pausar un conjunto dentro de una CBO no baja el gasto; para gastar menos se baja el presupuesto de la campaña.
 - 04/11/2026 — El conector de Meta puede volver con otro usuario: verificar que aparezca la cuenta 1945796639629607 antes de analizar.

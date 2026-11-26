@@ -27,6 +27,12 @@ Lista viva, ordenada por la prioridad de `proyectos.json`.
 - [ ] Decidir si Números estima los Ingresos Brutos como el IVA. Hoy se cargan como gasto cuando se pagan; en Somos Piedra son 5% minorista, o 2% con la escala de microempresa — Tomás — desde 08/10
 
 ## 2. Somos Piedra (`somos-piedra`)
+- [ ] Renovaciones con código (VS Code): R27 «La forma más fácil» ×4 arranques nuevos + R13 «Adoquín entrada» ×1 — Claude (prompt) / Tomás (pegar) — desde 25/11
+- [ ] Renovaciones IA: IA 76 «Todo IA granza» ×3 (Veo/Seedance, ~USD 10, falta OK del gasto) — Tomás — desde 25/11
+- [ ] Renovaciones manuales: 2 reemplazos de «Envío Neuquén» con video real (lentes) — Fran graba / Tomás edita — desde 25/11
+- [ ] Revisar los 17 borradores sin publicar de Ads Manager — Tomás — desde 25/11
+- [ ] Saldo cargado o tarjeta de respaldo en Meta (cortes 1, 22 y 23/11) — Tomás / quien paga — desde 25/11
+- [ ] 14/12 16:00: revisar pauta de El Emporio de la Piedra (recordatorio en el chat del 25/11) — Claude — desde 25/11
 
 ### Competidor, pauta y programado (desde 19/11)
 - [ ] Pagar el saldo pendiente de Meta ($14.352 + impuestos; 1 pago con error en 7 días, Meta avisa pausa) — Tomás / Fran — desde 19/11
