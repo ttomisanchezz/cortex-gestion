@@ -27,7 +27,7 @@ Lista viva, ordenada por la prioridad de `proyectos.json`.
 - [ ] Decidir si Números estima los Ingresos Brutos como el IVA. Hoy se cargan como gasto cuando se pagan; en Somos Piedra son 5% minorista, o 2% con la escala de microempresa — Tomás — desde 08/10
 
 ## 2. Somos Piedra (`somos-piedra`)
-- [ ] Renovaciones con código (VS Code): R27 «La forma más fácil» ×4 arranques nuevos + R13 «Adoquín entrada» ×1 — Claude (prompt) / Tomás (pegar) — desde 25/11
+- [ ] RENOVACIONES (publicada 27/11 00:45, 5 × $2.000): chequear entrega/gasto y pasar a la ESCALA lo que dé < $800/chat — Claude — desde 27/11
 - [ ] Renovaciones IA: IA 76 «Todo IA granza» ×3 (Veo/Seedance, ~USD 10, falta OK del gasto) — Tomás — desde 25/11
 - [ ] Renovaciones manuales: 2 reemplazos de «Envío Neuquén» con video real (lentes) — Fran graba / Tomás edita — desde 25/11
 - [ ] Revisar los 17 borradores sin publicar de Ads Manager — Tomás — desde 25/11
